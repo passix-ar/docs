@@ -10,7 +10,7 @@ Crear tu cuenta en Passix toma un par de minutos y te deja listo para publicar e
 ## Registrarte
 
 1. Entrá a [getpassix.com](https://getpassix.com) y hacé clic en **Crear cuenta**.
-2. Completá **nombre, apellido, razón social** (el nombre de tu productora, tu marca o el tuyo), **email y contraseña**. También podés registrarte con tu cuenta de **Google**.
+2. Completá **nombre, apellido, nombre del organizador** (el de tu productora, tu marca o el tuyo; es el que ven tus compradores), **email y contraseña**. También podés registrarte con tu cuenta de **Google**.
 3. Tildá **Acepto los Términos y Condiciones y la Política de Privacidad** y hacé clic en **Registro**.
 4. Te llega un email de **confirmación**: abrilo y confirmá tu dirección.
 
