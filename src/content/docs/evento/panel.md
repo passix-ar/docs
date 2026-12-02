@@ -15,14 +15,9 @@ Es la lista de pasos para dejar el evento listo: entradas, **ubicación**, pági
 
 ![Panel del evento con métricas en tiempo real](/img/panel/ev-dashboard.png)
 
-En el **Panel** ves las métricas clave:
+En el **Panel** ves las métricas clave: **Productos vendidos**, **Pedidos completados**, **Asistentes registrados**, **Ventas brutas**, **Ganancia**, **Tarifas totales** e **Impuesto total**, y un gráfico de ventas que filtrás por período (**Reciente**, **Semana**, **Mes**, **Trimestre** o **Evento**).
 
-- **Entradas vendidas** y disponibles.
-- **Ingresos** (bruto y neto).
-- **Pedidos** recientes.
-- **Vistas** de la página del evento.
-
-Todo se actualiza en tiempo real a medida que entran ventas.
+Todo se actualiza a medida que entran ventas.
 
 ## Secciones del menú
 
@@ -50,6 +45,7 @@ El menú lateral está agrupado igual que en el panel. Entre paréntesis, el nom
 |---|---|
 | **Entradas y productos** | Crear y editar lo que vendés → [ver](/evento/entradas/) |
 | **Pedidos** | Ver y gestionar compras → [ver](/ventas/ordenes/) |
+| **Taquilla** | Vender en la puerta → [ver](/check-in/taquilla/) |
 | **Códigos promocionales** | Descuentos y accesos → [ver](/evento/codigos-promocionales/) |
 | **Afiliados** | Medir ventas por promotor → [ver](/organizacion/afiliados/) |
 
@@ -72,4 +68,6 @@ En la vista del organizador, la barra muestra **Inicio**, **Eventos**, **Informe
 
 ## Estado del evento
 
-Arriba del panel controlás si el evento está en **Borrador** (solo vos) o **Publicado** (a la venta). Cambialo cuando esté todo listo.
+Arriba del panel controlás si el evento está en **Borrador** (solo lo ves vos) o **En vivo** (a la venta). Tocá el botón para publicarlo cuando esté todo listo, o para despublicarlo.
+
+Arriba del menú, **Cobrá** → **Configurar pagos** te lleva a conectar MercadoPago → ver [MercadoPago](/pagos/mercadopago/).

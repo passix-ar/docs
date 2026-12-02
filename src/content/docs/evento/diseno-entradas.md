@@ -28,7 +28,7 @@ Con el **Diseñador de entradas** personalizás cómo se ve la entrada con QR qu
 El asistente puede:
 
 - Ver la entrada **online** desde el link de su pedido.
-- **Descargarlo en PDF** para imprimir o guardar.
+- Imprimirla o guardarla como PDF con **Imprimir entrada**.
 - Recibirlo por **email** automáticamente tras la compra.
 
 ## Recomendaciones

@@ -11,21 +11,20 @@ Un **pedido** es cada compra que hace una persona. Agrupa una o más entradas y 
 
 ## Ver los pedidos
 
-En el evento, andá a **Pedidos** (menú **Venta de entradas**). Ves la lista con: comprador, total, estado, medio de pago y fecha. Podés **buscar** por nombre/email y **filtrar** por estado.
+En el evento, andá a **Pedidos** (menú **Venta de entradas**). Ves la lista con el cliente, el detalle del pedido, el monto, el pago y el estado. Podés buscar por nombre o email y filtrar por estado.
 
 ## Estados
 
-| Estado del pedido | Significado |
+| Estado | Significado |
 |---|---|
 | **Completado** | Pago confirmado, entradas emitidas. |
-| **Esperando pago** | Falta confirmar el pago (offline o MP pendiente). |
-| **Cancelado** | Anulado; el stock se libera. |
-
-| Estado de pago | Significado |
-|---|---|
-| **Pagado** | Entró el dinero. |
-| **Pendiente** | Aún no confirmado. |
+| **Reservado** | El comprador está pagando: las entradas se le guardan durante el tiempo de espera del pedido. |
+| **Esperando pago** | MercadoPago todavía no confirmó el pago (por ejemplo, un cupón de efectivo). |
+| **Esperando pago offline** | Falta que confirmes un [pago offline](/pagos/offline/). |
+| **Pago fallido** | El pago no se pudo completar. |
 | **Reembolsado** | Se devolvió el total desde MercadoPago (Passix lo registra solo). |
+| **Cancelado** | Anulado; el stock se libera. |
+| **Abandonado** | La reserva venció sin que se pagara. |
 
 Las ventas de la [taquilla](/check-in/taquilla/) muestran además el **Operador** que vendió y el **Pago** con que se cobró.
 
@@ -33,17 +32,17 @@ Las ventas de la [taquilla](/check-in/taquilla/) muestran además el **Operador*
 
 Abriendo un pedido podés:
 
-- **Reenviar** el email con las entradas.
+- **Reenviar correo electrónico del pedido**, con las entradas.
 - **Marcar como pagado** (para [pago offline](/pagos/offline/)).
-- **Cancelar** el pedido y liberar el stock.
+- **Cancelar pedido** y liberar el stock.
 - Los **reembolsos** se hacen desde MercadoPago, no desde acá → ver [Reembolsos](/ventas/reembolsos/).
 - Ver las **respuestas** a las [preguntas del checkout](/evento/preguntas/).
 - Editar datos del comprador o de los asistentes.
 
 ## Exportar
 
-Podés **exportar** los pedidos a CSV desde [Reportes](/ventas/reportes/) para tu contabilidad.
+Con **Exportar**, arriba de la lista, bajás los pedidos en CSV para tu contabilidad. Los totales por día y por entrada están en [Reportes](/ventas/reportes/).
 
 :::tip
-Si un comprador dice que "no le llegó la entrada", lo más rápido es abrir su pedido y usar **Reenviar email** (pedile que revise spam).
+Si un comprador dice que "no le llegó la entrada", lo más rápido es abrir su pedido y usar **Reenviar correo electrónico del pedido** (pedile que revise spam).
 :::

@@ -15,12 +15,12 @@ Tu organización tiene una **página pública** propia que lista todos tus event
 
 ## Personalizar
 
-Con el **diseñador de la organización** ajustás:
+Con el **Diseñador de página de inicio**, en el menú del organizador, ajustás:
 
-- **Portada** y logo.
-- **Colores** y tipografía.
-- **Descripción** / bio de la organización.
-- Redes y links de contacto.
+- **Imagen de portada** y **Logo**.
+- **Tema y colores**, el fondo y la **Tipografía**.
+
+La descripción, las redes y los datos de contacto se cargan en **Ajustes** → [Configuración del organizador](/organizacion/panel/).
 
 ## Para qué te sirve
 

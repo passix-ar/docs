@@ -10,7 +10,7 @@ Después de pagar, tu entrada con **código QR** queda disponible al instante.
 ## Dónde encontrarla
 
 - En el **email de confirmación** que te llega tras la compra.
-- Desde el **link de tu orden**, que podés volver a abrir cuando quieras.
+- Desde el **link de tu pedido**, que podés volver a abrir cuando quieras.
 
 ## ¿Perdiste el email?
 
@@ -19,7 +19,7 @@ Usá la **búsqueda de entradas**: en la pantalla de acceso de Passix hacé clic
 ## Formatos
 
 - Verla **online** desde el celular.
-- **Descargarla en PDF** para imprimir o guardar.
+- Imprimirla con **Imprimir entrada** (o **Imprimir entradas**, si son varias). Desde ahí también la guardás como PDF.
 - Agregarla a tus **notas / capturas** por si te quedás sin señal.
 
 ## En la puerta

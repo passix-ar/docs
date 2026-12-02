@@ -9,8 +9,8 @@ Desde acá controlás **cómo cobra** tu organización. Es la cuenta que usan to
 
 ## Qué configurás
 
-- **Cuenta de MercadoPago** vinculada → [Cobrar con MercadoPago](/pagos/mercadopago/).
-- **Impuestos y cargos** globales → [Impuestos y cargos](/pagos/impuestos-cargos/).
+- La cuenta de MercadoPago vinculada → [Cobrar con MercadoPago](/pagos/mercadopago/).
+- Los impuestos y cargos globales (**Impuestos y tarifas**) → [Impuestos y cargos](/pagos/impuestos-cargos/).
 - **Pago offline** (si lo habilitás como opción).
 
 ## Conectar o cambiar MercadoPago

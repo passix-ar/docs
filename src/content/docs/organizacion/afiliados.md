@@ -27,8 +27,7 @@ Los **afiliados** te permiten medir cuántas ventas trae cada promotor, RRPP o c
 Por cada afiliado ves:
 
 - **Ventas** atribuidas a su link.
-- **Ingresos** generados.
-- Cantidad de **entradas** vendidas.
+- **Ganancia** generada.
 
 ## Diferencia con los códigos promo
 

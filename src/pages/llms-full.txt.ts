@@ -1,7 +1,7 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 
-// Toda la ayuda en un solo texto plano, para el chatbot de la landing (passix-ar/landing#41).
+// Toda la ayuda en un solo texto plano, para el chatbot de la landing.
 // Son ~110 KB: entra entera en un prompt, así que el bot no necesita buscador. Los links van
 // absolutos porque el bot los cita desde otro dominio; con una ruta relativa darían 404 ahí.
 // El orden y los bytes son siempre los mismos para el mismo contenido: si no, la caché de

@@ -10,7 +10,7 @@ Un evento en Passix usa **cuatro imágenes distintas**, cada una con su función
 | Imagen | Dónde se carga | Medida recomendada | ¿Obligatoria? |
 |---|---|---|---|
 | **Imagen del evento** (flyer) | Diseñador de página de inicio → **Imágenes** | **1080 × 1080** (cuadrada) | Muy recomendada |
-| **Banner destacado** | Diseñador de página de inicio → **Imágenes** | **1920 × 640** (proporción 3:1) | Opcional |
+| **Banner destacado (opcional)** | Diseñador de página de inicio → **Imágenes** | **1920 × 640** (proporción 3:1) | Opcional |
 | **Logo de la entrada** | [Diseñador de entradas](/evento/diseno-entradas/) | Cuadrado, fondo transparente | Opcional |
 | **Plano del lugar** | Diseñador de página de inicio → **Imágenes** | Cualquier proporción, desde **600 de ancho y 400 de alto** | Opcional |
 

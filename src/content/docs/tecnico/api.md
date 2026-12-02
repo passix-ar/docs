@@ -41,7 +41,7 @@ Respuesta (resumida):
       "id": 123,
       "title": "Mi Evento",
       "start_date": "2026-08-15T21:00:00-03:00",
-      "status": "PUBLISHED"
+      "status": "LIVE"
     }
   ]
 }

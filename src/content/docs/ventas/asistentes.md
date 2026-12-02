@@ -5,7 +5,7 @@ sidebar:
   order: 2
 ---
 
-Un **asistente** es cada persona que ingresa con una entrada. Una orden de 3 entradas genera 3 asistentes, cada uno con su **QR** propio.
+Un **asistente** es cada persona que ingresa con una entrada. Un pedido de 3 entradas genera 3 asistentes, cada uno con su **QR** propio.
 
 ![Listado de asistentes](/img/panel/ev-attendees.png)
 
@@ -17,9 +17,9 @@ Si tu evento tiene [asientos numerados](/evento/asientos/), aparece además la c
 
 ## Acciones
 
-- **Reenviar** la entrada con QR a su email.
+- **Reenviar correo de la entrada**: le vuelve a mandar su entrada con QR.
 - **Editar** nombre/datos del asistente.
-- **Check-in manual**: marcar el ingreso a mano (útil si no tienen el QR). Ver [Escanear](/check-in/escanear/).
+- Marcar el ingreso a mano (útil si no tiene el QR): se hace en la puerta, buscándolo por nombre en la lista de registro y tocando **Registrar entrada**. Ver [Escanear](/check-in/escanear/).
 - **Cancelar** una entrada puntual. Si el evento tiene butacas, se **libera su asiento** y vuelve a estar disponible en el plano.
 - Ver las **respuestas** a las [preguntas por asistente](/evento/preguntas/).
 
@@ -35,7 +35,7 @@ Al guardar, la butaca queda vendida a su nombre y sale en su entrada, en el emai
 
 ## Exportar
 
-Exportá la lista de asistentes a **CSV** (con sus respuestas y, si corresponde, su **asiento**) desde [Reportes](/ventas/reportes/) para control en puerta o acreditación.
+Con **Exportar**, arriba de la lista, bajás los asistentes en CSV (con sus respuestas y, si corresponde, su asiento) para control en puerta o acreditación.
 
 :::tip
 Para acreditaciones grandes, exportá la lista ordenada por apellido y llevala también impresa como respaldo por si falla la conexión.

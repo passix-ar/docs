@@ -12,20 +12,20 @@ También es la salida cuando MercadoPago no está disponible: sirve para **publi
 ## Activarlo
 
 1. En la [configuración del evento](/evento/configuracion/), habilitá **pago offline**.
-2. Cargá las **instrucciones** que verá el comprador (CBU/alias, datos de transferencia, contacto). Podés insertar datos de la orden, como su número (`{{ order.public_id }}`), para que el comprador lo ponga como referencia en la transferencia: se reemplazan en el email, en la página de la orden y en el checkout.
+2. Cargá las **instrucciones** que verá el comprador (CBU/alias, datos de transferencia, contacto). Podés insertar datos del pedido, como su número (`{{ order.public_id }}`), para que el comprador lo ponga como referencia en la transferencia: se reemplazan en el email, en la página del pedido y en el checkout.
 
 ## Cómo funciona
 
 1. El comprador elige "pago offline" en el checkout.
-2. Se genera una orden en estado **esperando pago**.
+2. Se genera un pedido en estado **Esperando pago**.
 3. El comprador recibe las **instrucciones** y te transfiere/paga.
-4. Cuando confirmás que recibiste el dinero, marcás la orden como **pagada**.
+4. Cuando confirmás que recibiste el dinero, lo marcás como **pagado**.
 5. Recién ahí el asistente recibe su entrada con QR.
 
 ## Confirmar un pago
 
 1. Andá a [Pedidos](/ventas/ordenes/).
-2. Abrí la orden en estado *esperando pago*.
+2. Abrí el pedido en estado **Esperando pago**.
 3. **Marcar como pagado**.
 
 :::caution

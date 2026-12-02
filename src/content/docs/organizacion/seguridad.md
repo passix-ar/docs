@@ -50,7 +50,7 @@ Desde ese momento, quien no la tenga activada tiene que configurarla la próxima
 
 ## Si alguien pierde el celular y los códigos
 
-- **Un miembro del equipo:** un **Admin** de la cuenta toca **Restablecer dos factores** en su fila, en **Configuración de la cuenta → Usuarios**. La persona entra con su contraseña y la vuelve a configurar. Si esa persona también está en otra organización, lo tiene que hacer soporte.
+- **Un miembro del equipo:** un **Administrador** de la cuenta toca **Restablecer dos factores** en su fila, en **Configuración de la cuenta → Usuarios**. La persona entra con su contraseña y la vuelve a configurar. Si esa persona también está en otra organización, lo tiene que hacer soporte.
 - **Quien creó la cuenta:** escribinos a soporte. Cuando confirmemos que sos vos, la restablecemos.
 
 :::note

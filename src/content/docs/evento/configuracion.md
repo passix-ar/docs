@@ -5,82 +5,80 @@ sidebar:
   order: 2
 ---
 
-En **Configuración** definís todos los datos y el comportamiento de tu evento.
+En **Configuración del evento** definís todos los datos y el comportamiento de tu evento.
 
 El menú de secciones (en el celular, el selector de arriba) elige cuál ves. Cada sección se guarda con su propio botón **Guardar**.
 
 ![Configuración del evento](/img/panel/ev-settings.png)
 
-## Datos básicos
+## Detalles del evento
 
-- **Nombre** del evento.
-- **Fecha y hora** de inicio y fin.
+- **Nombre** y **Categoría** del evento.
+- **Fecha de inicio** y **Fecha de finalización**.
 - **Descripción** (aparece en la página pública).
-- **Estado**: Borrador o Publicado.
+- **Divisa** (por ejemplo ARS) y **Zona horaria** (importante para las fechas de venta y los recordatorios).
+
+El estado del evento no se cambia acá: arriba de todo, en el panel del evento, el botón dice **Borrador** o **En vivo**, y al tocarlo lo publicás o lo despublicás.
 
 ## Ubicación
 
-- **Presencial**: nombre del lugar y dirección (se muestra un mapa).
-- **Online**: cargás el link de acceso, que se envía al comprador tras pagar.
+- Un evento con lugar: **Nombre del lugar**, dirección y ciudad (se muestra un mapa).
+- Un evento online: tildá **Este es un evento en línea** y cargá los **Detalles de conexión** (el link de acceso), que ve el comprador después de comprar.
 
-## Ajustes generales
+## Pago y facturación
 
-- **Moneda** del evento (por ejemplo ARS).
-- **Zona horaria** (importante para fechas de venta y recordatorios).
-
-## Ajustes de pago
-
-- Método(s) de pago habilitados: **MercadoPago** y/o **pago offline**.
+- **Métodos de pago** habilitados: **Aceptá pagos a través de MercadoPago** y/o **Pagos offline**.
 - Ver [Cómo cobra Passix](/pagos/como-cobra-passix/) y [MercadoPago](/pagos/mercadopago/).
 
 Un evento **publicado** tiene que quedarse siempre con al menos un método con el que cobrar. Si intentás destildarlos todos, no te va a dejar guardar: pasalo a **Borrador** primero.
 
 Ojo con esto: tener MercadoPago tildado no alcanza si la cuenta de la organización no está conectada. En ese caso el evento se comporta como si no tuviera ese método, y para publicarlo vas a necesitar [conectar MercadoPago](/pagos/mercadopago/) o habilitar el [pago offline](/pagos/offline/).
 
-## Ajustes del checkout
+## Proceso de compra
 
-- **Tiempo de reserva**: cuántos minutos se le reservan las entradas a un comprador mientras paga. Por defecto son **15 minutos**. Pasado ese plazo, si no pagó, las entradas (y las [butacas](/evento/asientos/)) vuelven a estar disponibles para otros, y MercadoPago ya no acepta pagos con tarjeta ni con dinero en cuenta. Un cupón de efectivo generado a tiempo se puede pagar después.
-- **Términos y condiciones** del evento.
-- **Mensaje de confirmación** que ve el comprador al terminar.
+- **Tiempo de espera del pedido**: cuántos minutos se le reservan las entradas a un comprador mientras paga. Por defecto son **15 minutos**. Pasado ese plazo, si no pagó, las entradas (y las [butacas](/evento/asientos/)) vuelven a estar disponibles para otros, y MercadoPago ya no acepta pagos con tarjeta ni con dinero en cuenta. Un cupón de efectivo generado a tiempo se puede pagar después.
+- **Mensaje previo al pago** y **Mensaje posterior al pago**: textos que ve el comprador antes de pagar y al terminar.
+- **Recopilación de información del asistente**: **Por pedido** (los datos de quien compra) o **Por entrada** (los de cada asistente).
+- **Mostrar casilla de aceptación de marketing**: suma una casilla para que el comprador acepte recibir novedades.
 
 ## SEO y compartir
 
 Textos e imagen para cuando el link se comparte en redes o WhatsApp. La imagen que se usa es el flyer del evento → ver [Imágenes del evento](/evento/imagenes/).
 
-## Correo electrónico y notificaciones
+## Correo y plantillas
 
 - **Correo electrónico de soporte**: la dirección de contacto que ve el comprador en los emails del evento.
-- **Mensaje de pie de página**: un texto que se suma al final de todos los emails de este evento.
+- **Mensaje de pie de página de correo electrónico**: un texto que se suma al final de todos los emails de este evento.
 - **Notificar al organizador de nuevos pedidos**: te llega un email por cada compra.
 
 Los emails al comprador salen en el idioma de su navegador, y si Passix no tiene ese idioma, en español. Las fechas y horas van en la zona horaria del evento.
 
 Acá también podés escribir **plantillas propias** para los emails automáticos, que reemplazan a las de tu organización solo en este evento → ver [Emails automáticos y plantillas](/organizacion/emails/).
 
-## Otras configuraciones
+## Misceláneo
 
 - **Modo de visualización de precios**: elegís cómo ve el comprador los [impuestos y cargos](/pagos/impuestos-cargos/).
 
 | Opción | Qué ve el comprador |
 |---|---|
-| **Incluir impuestos y cargos en el precio** | Un solo precio final, con todo adentro. |
-| **Mostrar impuestos y cargos por separado** | El precio de la entrada y, debajo, los cargos discriminados. |
+| **Incluye impuestos y tasas en el precio.** | Un solo precio final, con todo adentro. |
+| **Mostrar impuestos y tarifas por separado** | El precio de la entrada y, debajo, los cargos discriminados. |
 
 - **Ocultar página de inicio**: saca del menú lateral la pantalla **Empezando** (la lista de pasos para preparar el evento). Útil cuando ya sabés el circuito y no querés el recordatorio.
 
 ## Zona de peligro
 
-Al fondo de la configuración están las acciones que no se deshacen solas. **Solo los administradores de la cuenta** pueden usarlas: si no lo sos, vas a ver el aviso de que necesitás contactar al administrador.
+Al fondo de la configuración están las acciones que no se deshacen solas. Solo los administradores de la cuenta pueden usarlas: si no lo sos, vas a ver **Acceso de administrador requerido**.
 
 ### Archivar
 
-**Archivar** saca el evento de la vista pública sin borrar nada: deja de ser visible y de venderse, pero conservás los pedidos, los asistentes y los reportes. Es reversible con **Restaurar evento**.
+**Archivar evento** saca el evento de la vista pública sin borrar nada: deja de ser visible y de venderse, pero conservás los pedidos, los asistentes y los reportes. Es reversible con **Restaurar evento**.
 
 Es lo que querés en el 95% de los casos: un evento que ya pasó, o uno que se suspendió.
 
 ### Eliminar
 
-**Eliminar** borra el evento y todos sus datos asociados, de forma permanente. Para confirmarlo tenés que **escribir una palabra de confirmación**.
+**Eliminar evento** borra el evento y todos sus datos asociados, de forma permanente. Para confirmarlo tenés que **escribir una palabra de confirmación**.
 
 :::caution
 Un evento con **pedidos completados no se puede eliminar**. Passix te lo va a impedir y te va a pedir que primero canceles esos pedidos.
@@ -113,5 +111,5 @@ Lo que **no** se copia: las **secciones de [asientos numerados](/evento/asientos
 :::
 
 :::tip
-Cargá bien la zona horaria y la moneda **antes** de vender: cambiarlas con ventas hechas puede confundir reportes.
+Cargá bien la zona horaria y la divisa **antes** de vender: cambiarlas con ventas hechas puede confundir reportes.
 :::

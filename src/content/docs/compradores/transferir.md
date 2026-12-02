@@ -16,8 +16,8 @@ Si compraste varias entradas, **cada asistente tiene su propio QR**. Reenviale a
 Si querés que una entrada quede a nombre de otra persona, **contactá al organizador**. Desde su panel puede **editar los datos del asistente** (nombre y email) en la sección de asistentes y reenviarle la entrada a la nueva persona.
 
 - Buscá el contacto del organizador en la página del evento o en el email de tu compra.
-- Indicale tu **número de orden** y el nombre nuevo.
+- Indicale tu **número de pedido** y el nombre nuevo.
 
 :::note
-Passix no tiene (por ahora) una transferencia automática que hagas vos mismo desde la orden. El cambio de titular lo realiza el **organizador**.
+Passix no tiene (por ahora) una transferencia automática que hagas vos mismo desde el pedido. El cambio de titular lo realiza el **organizador**.
 :::

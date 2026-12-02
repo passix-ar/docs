@@ -26,11 +26,14 @@ El link de check-in **no requiere cuenta ni login**: quien lo tenga puede escane
 
 | Resultado | Significado |
 |---|---|
-| 🟢 **Válido** | Entrada correcta, primer ingreso. Dejá pasar. |
-| 🔴 **Ya usada** | El QR ya fue escaneado antes. Posible duplicado. |
-| 🔴 **Inválida** | No corresponde a este evento/lista. |
+| 🟢 **Registrado** | Entrada correcta, primer ingreso. Dejá pasar. |
+| 🔴 **Ya estaba registrado** | El QR ya fue escaneado antes. Posible duplicado. |
+| 🔴 **No es válida para esta lista** | La entrada es de otro tipo o de otra lista. |
+| 🔴 **Entrada cancelada** | El pedido o la entrada se cancelaron. |
+| 🔴 **Pedido no pagado** | El pedido todavía espera el pago (por ejemplo, un pago offline). |
+| 🔴 **Asistente no encontrado** | El QR no es de este evento. |
 
-El aviso de cada escaneo muestra el **nombre** del asistente y el **tipo de entrada**. Si tu evento tiene [asientos numerados](/evento/asientos/), suma la **butaca**: por ejemplo `VIP · Platea B7`. Sirve para indicarle en el momento dónde sentarse, sin tener que buscar la orden.
+El aviso de cada escaneo muestra el **nombre** del asistente y el **tipo de entrada**. Si tu evento tiene [asientos numerados](/evento/asientos/), suma la **butaca**: por ejemplo `VIP · Platea B7`. Sirve para indicarle en el momento dónde sentarse, sin tener que buscar el pedido.
 
 Al lado del nombre de la lista ves cuántos **ingresaron sobre el total** (por ejemplo `120/340`). Cuenta también los ingresos que el celular todavía no envió por falta de señal.
 
@@ -38,7 +41,7 @@ Al lado del nombre de la lista ves cuántos **ingresaron sobre el total** (por e
 
 Debajo del estado de sincronización queda el **último escaneo** con su resultado. Tocalo para ver los últimos 20: quién era, qué entrada traía y si pasó, ya había ingresado o fue rechazado.
 
-Si un ingreso que se registró sin señal después es **rechazado** por Passix (por ejemplo, porque la entrada se canceló mientras tanto), ese escaneo pasa a **rojo** y aparece el aviso **N rechazados**: es alguien que entró sin una entrada válida.
+Si un ingreso que se registró sin señal después es **rechazado** por Passix (por ejemplo, porque la entrada se canceló mientras tanto), ese escaneo pasa a **rojo** y aparece el aviso con la cantidad (por ejemplo **2 rechazados**): es alguien que entró sin una entrada válida.
 
 ## Si se corta la señal
 
@@ -47,7 +50,7 @@ El escáner **sigue funcionando sin conexión**. Los ingresos quedan guardados e
 | Mensaje | Qué significa |
 |---|---|
 | **Todos los check-ins sincronizados** | Todo está registrado en Passix. |
-| **Sincronizando…** | Hay ingresos esperando para enviarse. |
+| **Sincronizando N check-in(s)…** | Hay ingresos esperando para enviarse. |
 | **Sin conexión — el escáner sigue funcionando** | Seguí escaneando: se envían cuando vuelva la señal. |
 
 Con señal, la lista se actualiza sola, así que también ves las ventas de último momento y los ingresos que registró otro celular.

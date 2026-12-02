@@ -5,14 +5,15 @@
 // Proporción: la misma que el sidebar del panel (marca 40 + gap 8 + wordmark 140),
 // escalada a marca 44. Se genera a 4x para que quede nítido en pantallas retina.
 //
-//   node scripts/build-logo.mjs [ruta/a/hi-events/frontend/public/logos]
+//   node scripts/build-logo.mjs <carpeta de logos de la app>
 
 import sharp from 'sharp';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const here = dirname(fileURLToPath(import.meta.url));
-const logos = process.argv[2] ?? join(here, '../../hi-events/frontend/public/logos');
+const logos = process.argv[2];
+if (!logos) throw new Error('Pasale la carpeta de logos de la app: node scripts/build-logo.mjs <carpeta>');
 const out = join(here, '../src/assets');
 
 const SCALE = 4;

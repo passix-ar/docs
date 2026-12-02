@@ -14,7 +14,7 @@ Passix cobra a través de **MercadoPago**. Conectás tu cuenta una vez y el dine
 1. En el menú, entrá a **Cobrá → Configurar pagos**. Te lleva a **Configuración de la cuenta → Pago y plan**.
 2. Hacé clic en **Conectar MercadoPago**.
 3. Se abre MercadoPago: **iniciá sesión** con la cuenta donde querés cobrar.
-4. **Autorizá** a Passix a operar en tu nombre.
+4. Autorizá a Passix a operar en tu nombre.
 5. Volvés al panel con la cuenta ya **vinculada**. ✅
 
 Esto usa la conexión oficial de MercadoPago (OAuth): Passix nunca ve tu contraseña de MP.
@@ -50,13 +50,15 @@ Si ninguno queda sin método, la desconexión sigue adelante y te avisa cuántos
 Los pagos que ya se iniciaron **se acreditan igual**, y los pedidos anteriores no se ven afectados. Los reembolsos se hacen desde tu panel de MercadoPago, que sigue siendo tuyo → ver [Reembolsos](/ventas/reembolsos/).
 :::
 
-## Estados de pago
+## Cómo se ve el pago en tus pedidos
 
-| Estado | Qué significa |
+| Estado del pedido | Qué significa |
 |---|---|
-| **Aprobado / Pagado** | Entró la plata, pedido completado. |
-| **Pendiente** | MP aún no confirmó (ej. pago en efectivo). |
-| **Rechazado** | El pago falló; el comprador puede reintentar. |
+| **Completado** | MercadoPago aprobó el pago y se emitieron las entradas. |
+| **Esperando pago** | MercadoPago todavía no lo confirmó (por ejemplo, un pago en efectivo). |
+| **Pago fallido** | El pago fue rechazado; el comprador puede volver a intentar. |
+
+Todos los estados están en [Pedidos](/ventas/ordenes/).
 
 ## Problemas comunes
 

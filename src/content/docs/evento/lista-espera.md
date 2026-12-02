@@ -11,9 +11,9 @@ La **lista de espera** (waitlist) se activa cuando una entrada o el evento se **
 
 ## Activarla
 
-1. En el evento, andá a **Lista de espera**.
-2. **Activá** la funcionalidad.
-3. Personalizá el mensaje que ve quien se anota.
+1. En cada entrada que quieras, tildá **Habilitar lista de espera** (en [Entradas y productos](/evento/entradas/), al editarla).
+2. En **Configuración del evento** → **Lista de espera** definís si se procesa sola (**Procesar lista de espera automáticamente**) y el **Tiempo límite de la oferta**, en minutos.
+3. En el menú **Lista de espera** del evento ves quién se anotó y le ofrecés lugares.
 
 Cuando una entrada llega a stock 0, los compradores ven un formulario para **dejar su email**.
 
@@ -21,7 +21,7 @@ Cuando una entrada llega a stock 0, los compradores ven un formulario para **dej
 
 - Los interesados se anotan con su email.
 - Si liberás stock (por una cancelación o porque subís el cupo), podés **ofrecer** lugares a la lista.
-- La oferta puede tener **tiempo de expiración**: si no compran en X, el lugar pasa al siguiente.
+- La oferta tiene un **Tiempo límite de la oferta**: si no compran a tiempo, el lugar pasa al siguiente.
 
 :::note
 Passix procesa automáticamente las **ofertas expiradas** de la lista de espera y libera el lugar para el siguiente interesado.

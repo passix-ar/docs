@@ -12,11 +12,11 @@ sidebar:
 1. El comprador elige sus entradas y va al checkout.
 2. Paga con **MercadoPago** (tarjeta, dinero en cuenta o efectivo).
 3. El dinero se acredita en **tu** cuenta de MercadoPago.
-4. La orden pasa a **completada** y el comprador recibe su entrada con QR.
+4. El pedido pasa a **Completado** y el comprador recibe su entrada con QR.
 
 ## Comisiones
 
-Passix cobra una **comisión de plataforma** según tu plan. La ves en el evento, en **Configuración → Tarifas de plataforma**.
+Passix cobra una **comisión de plataforma** según tu plan. La ves en el evento, en **Configuración del evento** → **Tarifas de plataforma**.
 
 ### Vos elegís quién la paga
 

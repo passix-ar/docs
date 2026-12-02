@@ -33,8 +33,8 @@ Al cancelar, el **QR deja de ser válido** (en la puerta da inválido) y se **li
 
 | Acción | Dónde | Qué hace |
 |---|---|---|
-| **Reembolsar** | MercadoPago | Devuelve el dinero. No toca las entradas. |
-| **Cancelar** | Passix | Invalida el QR y libera stock y butacas. No devuelve dinero. |
+| Reembolsar | MercadoPago | Devuelve el dinero. No toca las entradas. |
+| **Cancelar pedido** | Passix | Invalida el QR y libera stock y butacas. No devuelve dinero. |
 
 ## Plazos
 

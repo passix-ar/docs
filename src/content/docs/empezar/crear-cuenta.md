@@ -22,11 +22,11 @@ Hasta que no confirmes el email **no vas a poder publicar eventos**, y algunas o
 
 Al registrarte se crea automáticamente una **organización**: es la entidad bajo la que vendés (tu productora, tu marca o vos mismo). Todos tus eventos, tu cuenta de cobro y tu equipo cuelgan de ella.
 
-Podés cambiar el nombre, el logo y los datos en **Configuración de la organización**. Ver [Tu organización](/organizacion/panel/).
+Podés cambiar el nombre, el logo y los datos en **Ajustes**, en el menú del organizador. Ver [Tu organización](/organizacion/panel/).
 
 ## Iniciar sesión
 
-Para entrar al panel, usá **Iniciar sesión** con tu email y contraseña. ¿Olvidaste la clave? Usá **¿Olvidaste tu contraseña?** y te llega un link para restablecerla.
+Para entrar al panel, tocá **Ingresar** con tu email y contraseña. ¿Olvidaste la clave? Usá **¿Olvidaste tu contraseña?** y te llega un link para restablecerla.
 
 Si Passix actualiza sus términos o su política de privacidad, al entrar vas a ver **Actualizamos nuestros documentos legales**. Leelos desde los links, tildá **Leí y acepto estos documentos** y tocá **Aceptar y continuar**. Hasta que no los aceptes no podés usar el panel, pero tus eventos siguen vendiendo.
 

@@ -2,7 +2,11 @@
 
 El sitio de ayuda para organizadores y compradores, hecho con Astro + Starlight. **Este repo es
 público**: acá solo va ayuda para usuarios. Nada interno (decisiones, riesgos, infraestructura,
-números, estrategia), y nada que nombre a Hi.Events.
+números, estrategia), y nada que nombre el software sobre el que está hecha la app.
+
+**Los PRs y los mensajes de commit también son públicos.** Se escriben como la ayuda: qué cambia
+para el usuario y cómo se probó. Sin nombres de clases ni de archivos de la app, sin staging, releases,
+decisiones ni porcentajes de comisión, y sin capturas con datos reales.
 
 ## Correr y publicar
 
@@ -20,7 +24,7 @@ Por eso a `main` se entra únicamente por PR.
 - **En español rioplatense, de vos, directo y concreto:** "Andá a **Asistentes** y tocá
   **Crear**". Para quien organiza un evento, no para un programador.
 - **Los nombres de botones y menús, exactos y en negrita**, tal como aparecen en el panel en
-  español. Ante la duda, buscalos en `hi-events/frontend/src/locales/es.po`.
+  español. Ante la duda, buscalos en el `es.po` del frontend de la app, en su `main`.
 - **Estructura:**
   1. Frontmatter con `title`, `description` y `sidebar.order`.
   2. Un párrafo que dice qué resuelve la página.
@@ -37,6 +41,6 @@ Por eso a `main` se entra únicamente por PR.
 
 ## Cuándo se toca
 
-Cuando un PR de `hi-events` cambia algo que ve el organizador o el comprador, la página
+Cuando un PR de la app cambia algo que ve el organizador o el comprador, la página
 correspondiente se actualiza en este repo antes de cerrar la tarea. El PR de acá referencia la tarea
-de la funcionalidad (`Refs passix-ar/hi-Events#N`), porque este repo no tiene issues.
+de la funcionalidad (`Refs passix-ar/<repo>#N`), porque este repo no tiene issues.
