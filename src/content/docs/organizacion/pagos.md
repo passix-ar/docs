@@ -9,13 +9,13 @@ Desde acá controlás **cómo cobra** tu organización. Es la cuenta que usan to
 
 ## Qué configurás
 
-- **Cuenta de MercadoPago** vinculada → [Cobrar con MercadoPago](/pagos/mercadopago/).
-- **Impuestos y cargos** globales → [Impuestos y cargos](/pagos/impuestos-cargos/).
+- La cuenta de MercadoPago vinculada → [Cobrar con MercadoPago](/pagos/mercadopago/).
+- Los impuestos y cargos globales (**Impuestos y tarifas**) → [Impuestos y cargos](/pagos/impuestos-cargos/).
 - **Pago offline** (si lo habilitás como opción).
 
 ## Conectar o cambiar MercadoPago
 
-1. En el menú, entrá a **Cobrá → Configurar pagos** (o andá a **Configuraciones de la cuenta → Pago y plan**).
+1. En el menú, entrá a **Cobrá → Configurar pagos** (o andá a **Configuración de la cuenta → Pago y plan**).
 2. **Conectar MercadoPago** (o desconectar la cuenta actual).
 3. Autorizá y volvés con la cuenta vinculada.
 

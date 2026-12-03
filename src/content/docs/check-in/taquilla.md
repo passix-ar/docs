@@ -67,7 +67,7 @@ Mientras cobrás, las entradas y las butacas quedan **reservadas por 30 minutos*
 En la pestaña **Ventas** de la taquilla están las últimas 20 ventas. Tocá una para:
 
 - **Mandar las entradas por mail.** Si la venta no tenía email, cargalo en **Enviar las entradas por email**. Si ya tenía, tocá **Reenviar entradas**. Cada venta se puede enviar hasta 3 veces cada 10 minutos.
-- **Anular la venta**, para corregir un error en el momento. **Anular venta** cancela las entradas y libera el stock y las butacas. Se puede solo:
+- **Anular venta**, para corregir un error en el momento. **Anular venta** cancela las entradas y libera el stock y las butacas. Se puede solo:
   - durante los **30 minutos** siguientes a la venta;
   - si **ninguna entrada se escaneó** todavía en la puerta;
   - si **no se cobró con Mercado Pago**. Esa venta se devuelve desde Mercado Pago (ver [Reembolsos](/ventas/reembolsos/)) y se cancela desde [Pedidos](/ventas/ordenes/).

@@ -12,7 +12,7 @@ Además de los [mensajes que enviás a mano](/ventas/mensajes/), Passix manda **
 | Email | A quién le llega | Cuándo |
 |---|---|---|
 | **Confirmación de pedido** | Al comprador | Cuando hace la compra |
-| **Entrada del asistente** | A cada asistente | Con su ticket y su QR |
+| **Entrada del asistente** | A cada asistente | Con su entrada y su QR |
 
 Los dos salen sin que tengas que hacer nada. Personalizarlos es opcional.
 
@@ -26,8 +26,8 @@ Plantilla de Passix          (la que viene por defecto)
         └── Plantilla del evento     (reemplaza a las dos, solo en ese evento)
 ```
 
-- Para todos tus eventos: **configuración de la organización** → plantillas de email.
-- Para un evento puntual: dentro del evento, **Configuración** → ajustes de email.
+- Para todos tus eventos: **Ajustes** del organizador → **Plantillas de correo**.
+- Para un evento puntual: dentro del evento, **Configuración del evento** → **Correo y plantillas**.
 
 Si un nivel no tiene plantilla propia, se usa la del nivel de arriba. En el panel te lo aclara: *"Se usará la plantilla del organizador o la predeterminada"*.
 
@@ -77,12 +77,12 @@ También están disponibles `state_or_region`, `zip_or_postal_code` y `country` 
 
 | Variable | Qué trae |
 |---|---|
-| `{{ order.number }}` | Número de orden |
+| `{{ order.number }}` | Número de pedido |
 | `{{ order.total }}` | Total pagado |
 | `{{ order.date }}` | Fecha de la compra |
 | `{{ order.first_name }}` · `{{ order.last_name }}` | Nombre del comprador |
 | `{{ order.email }}` | Email del comprador |
-| `{{ order.url }}` | Enlace a la orden |
+| `{{ order.url }}` | Enlace al pedido |
 
 ### Del asistente y su entrada
 
@@ -101,10 +101,10 @@ También están disponibles `state_or_region`, `zip_or_postal_code` y `country` 
 
 ## Ajustes de email del evento
 
-Dentro de cada evento, en **Configuración**, hay tres opciones que no dependen de las plantillas:
+Dentro de cada evento, en **Configuración del evento** → **Correo y plantillas**, hay tres opciones que no dependen de las plantillas:
 
 - **Correo electrónico de soporte**: la dirección a la que escribe el comprador si tiene un problema. Es la que aparece como contacto en los emails del evento.
-- **Mensaje de pie de página**: un texto que se agrega al final de **todos** los emails de ese evento. Sirve para datos fiscales, la política de reembolsos o cómo llegar.
+- **Mensaje de pie de página de correo electrónico**: un texto que se agrega al final de **todos** los emails de ese evento. Sirve para datos fiscales, la política de reembolsos o cómo llegar.
 - **Notificar al organizador de nuevos pedidos**: si lo activás, te llega un email por cada compra.
 
 :::tip

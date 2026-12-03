@@ -9,32 +9,24 @@ Los **reportes** te dan la foto de cómo va tu evento y te permiten exportar dat
 
 ![Informes y estadísticas del evento](/img/panel/ev-reports.png)
 
-## Métricas principales
+## Informes disponibles
 
-- **Entradas vendidas** por tipo.
-- **Ingresos**: bruto, neto (después de comisiones) y por medio de pago.
-- **Órdenes**: completadas, pendientes, canceladas.
-- **Asistentes** y **check-ins** realizados.
-- **Evolución** de ventas en el tiempo.
-
-## Reportes disponibles
-
-| Reporte | Qué muestra |
+| Informe | Qué muestra |
 |---|---|
-| **Ventas diarias** | Cuánto vendiste por día. |
-| **Productos** | Rendimiento por tipo de entrada. |
-| **Promocodes** | Uso y descuento de cada [código](/evento/codigos-promocionales/). |
-| **Impuestos y cargos** | Detalle de [impuestos/fees](/pagos/impuestos-cargos/). |
-| **Asistentes** | Lista completa con sus datos. |
+| **Ventas de productos** | Ventas, ingresos e impuestos por cada entrada o producto. |
+| **Informe de ventas diarias** | Ventas, impuestos y cargos de cada día. |
+| **Informe de códigos promocionales** | Uso y descuento de cada [código](/evento/codigos-promocionales/). |
+
+Los números del día a día (ventas, pedidos, vistas de página) están en el **Panel** del evento → ver [Panel del evento](/evento/panel/).
 
 ## Exportar (CSV)
 
-Casi todos los reportes se **exportan a CSV** para abrir en Excel/Sheets o pasar a tu contador. Incluyen las respuestas a las [preguntas del checkout](/evento/preguntas/).
+Los informes se descargan en CSV para abrir en Excel o Sheets, o pasarle a tu contador. La lista completa de asistentes, con las respuestas a las [preguntas del checkout](/evento/preguntas/), se exporta desde [Asistentes](/ventas/asistentes/) con **Exportar**.
 
 ## A nivel organización
 
 Además del reporte por evento, tenés una vista consolidada de **todos tus eventos** en el [panel de la organización](/organizacion/panel/).
 
 :::tip
-Exportá el reporte de asistentes **la noche antes** del evento como respaldo offline para la puerta.
+Exportá la lista de [asistentes](/ventas/asistentes/) **la noche antes** del evento como respaldo offline para la puerta.
 :::

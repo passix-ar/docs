@@ -1,6 +1,6 @@
 ---
 title: Conceptos clave
-description: El vocabulario de Passix — organización, evento, producto, orden, asistente y más.
+description: El vocabulario de Passix — organización, evento, producto, pedido, asistente y más.
 ---
 
 Un glosario rápido para entender cómo se relacionan las piezas de Passix.
@@ -17,11 +17,11 @@ Lo que vendés dentro de un evento. Puede ser una **entrada** (General, VIP) o u
 ## Categoría de productos
 Agrupa entradas relacionadas en la página (por ejemplo "Preventas", "Combos"). Ordena y organiza el checkout.
 
-## Orden
-Cada compra que hace una persona. Agrupa una o más entradas y tiene un **estado** (completada, esperando pago, cancelada) y un **estado de pago**. Ver [Órdenes](/ventas/ordenes/).
+## Pedido
+Cada compra que hace una persona. Agrupa una o más entradas y tiene un **estado** (completado, esperando pago, cancelado) y un **estado de pago**. Ver [Pedidos](/ventas/ordenes/).
 
 ## Asistente (Attendee)
-La persona que efectivamente ingresa con una entrada. Una orden de 3 entradas genera 3 asistentes, cada uno con su **QR**. Ver [Asistentes](/ventas/asistentes/).
+La persona que efectivamente ingresa con una entrada. Un pedido de 3 entradas genera 3 asistentes, cada uno con su **QR**. Ver [Asistentes](/ventas/asistentes/).
 
 ## Sección de asientos
 Una grilla de **filas × butacas** vinculada a una entrada, para eventos con asientos numerados. El comprador elige su butaca sobre un plano de la sala. Ver [Asientos numerados](/evento/asientos/).
@@ -34,7 +34,7 @@ Un código que aplica **descuento** o habilita entradas ocultas. Ver [Códigos p
 
 ## Estados de un evento
 - **Borrador**: solo lo ves vos, no se vende.
-- **Publicado**: visible y a la venta.
+- **En vivo**: visible y a la venta.
 - Podés además marcarlo como **visible/oculto** en listados.
 
 ## ¿Cómo se relacionan?
@@ -44,7 +44,7 @@ Organización
 └── Evento
     ├── Productos / Entradas  →  se compran en una...
     │   └── Sección de asientos (opcional: el comprador elige butaca)
-    ├── Órdenes               →  cada una genera...
+    ├── Pedidos               →  cada uno genera...
     │   └── Asistentes (QR)   →  se validan con...
     └── Listas de check-in
 ```

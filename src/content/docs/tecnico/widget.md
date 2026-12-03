@@ -1,47 +1,39 @@
 ---
 title: Widget embebible
-description: Insertá el checkout de Passix en tu propia web sin salir de tu sitio.
+description: Mostrá las entradas de tu evento en tu propia web y vendé con el checkout de Passix.
 sidebar:
   order: 3
 ---
 
-El **widget** te deja mostrar el flujo de compra de Passix embebido en tu web, en lugar de mandar al comprador a una página separada.
+El **widget** muestra las entradas de tu evento dentro de tu web: el comprador las elige ahí, sin tener que buscar el evento en Passix.
 
 ![Widget embebible del evento](/img/panel/ev-widget.png)
 
-## Qué resuelve
+## Insertarlo en tu sitio
 
-- Mantener al comprador dentro de tu sitio.
-- Reducir fricción en la compra.
-- Reutilizar el checkout y el pago de Passix con tu branding.
+1. En el evento, andá a **Insertar widget** (menú **Integraciones**).
+2. En **Configuración del widget** elegí los **Colores** y la **Apariencia**: fondo, color primario, textos, **Texto del botón Continuar** y **Relleno**. A la derecha ves la **Vista previa del widget**.
+3. En **Código de incrustación**, copiá las dos partes:
+   - el código que va en el `<head>` de tu sitio;
+   - el **Script de incrustación**, que va donde quieras que aparezca el widget.
 
-## Flujo del widget
+Si tu sitio está hecho con React u otro framework, en **Código del componente** tenés un ejemplo de uso.
 
-1. El comprador elige las entradas.
-2. Carga sus datos.
-3. Paga con el método disponible.
-4. Vuelve al sitio con el estado final de la orden.
+## Cómo compra la gente
 
-## Estados comunes
+1. El comprador elige las entradas en el widget, dentro de tu sitio.
+2. Al tocar **Continuar**, el checkout de Passix se abre en una **pestaña nueva**: ahí carga sus datos y paga con MercadoPago o con el pago offline.
+3. La entrada le llega por email, igual que en cualquier compra.
 
-| Estado | Qué pasa |
-|---|---|
-| **Selección de productos** | El comprador elige entradas. |
-| **Carga de información** | Completa nombre, email y preguntas. |
-| **Pago** | Se procesa MercadoPago o pago offline. |
-| **Retorno** | Se muestra confirmación o error. |
-| **Impresión** | Opcionalmente se abre la vista para imprimir orden o entradas. |
+## Recomendaciones
 
-## Recomendaciones de integración
+- Probalo en tu sitio antes de difundirlo: hacé una compra de prueba de punta a punta.
+- Si necesitás enterarte de cada venta en tu sistema, usá [Webhooks](/tecnico/webhooks/): el widget no le avisa a tu página cuando termina la compra.
 
-- Probalo primero en un entorno de desarrollo.
-- Escuchá el resultado final por **webhook** además de la respuesta visual del widget.
-- Mostrá un mensaje claro si la compra queda en estado pendiente.
+## Estilos
 
-## Estilos y CSS
-
-El widget carga sus propios estilos. Para retoques menores podés usar CSS global en tu página.
+El widget carga sus propios estilos. Los colores se cambian desde **Configuración del widget**, no con el CSS de tu página.
 
 :::tip
-Si integrás el widget, combiná esta guía con [API pública](/tecnico/api/) y [Webhooks](/tecnico/webhooks/) para tener el flujo completo.
+Para mostrar tus eventos con tu propio diseño, en vez del widget, usá la [API pública](/tecnico/api/).
 :::

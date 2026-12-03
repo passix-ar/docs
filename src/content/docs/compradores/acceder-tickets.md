@@ -1,5 +1,5 @@
 ---
-title: Acceder a tus tickets
+title: Acceder a tus entradas
 description: Dónde encontrar tu entrada con QR después de comprar.
 sidebar:
   order: 2
@@ -10,16 +10,16 @@ Después de pagar, tu entrada con **código QR** queda disponible al instante.
 ## Dónde encontrarla
 
 - En el **email de confirmación** que te llega tras la compra.
-- Desde el **link de tu orden**, que podés volver a abrir cuando quieras.
+- Desde el **link de tu pedido**, que podés volver a abrir cuando quieras.
 
 ## ¿Perdiste el email?
 
-Usá la **búsqueda de entradas**: en la pantalla de acceso de Passix hacé clic en **"¿Solo buscás tus entradas?"**, ingresá el **email** con el que compraste y te llega un enlace para volver a ver tus órdenes y tickets. No necesitás crear una cuenta.
+Usá la **búsqueda de entradas**: en la pantalla de acceso de Passix hacé clic en **"¿Solo buscás tus entradas?"**, ingresá el **email** con el que compraste y te llega un enlace para volver a ver tus pedidos y entradas. No necesitás crear una cuenta.
 
 ## Formatos
 
 - Verla **online** desde el celular.
-- **Descargarla en PDF** para imprimir o guardar.
+- Imprimirla con **Imprimir entrada** (o **Imprimir entradas**, si son varias). Desde ahí también la guardás como PDF.
 - Agregarla a tus **notas / capturas** por si te quedás sin señal.
 
 ## En la puerta

@@ -1,49 +1,48 @@
 ---
-title: Órdenes
+title: Pedidos
 description: "Consultá, filtrá y gestioná cada compra: estados, pagos, reenvíos y cancelaciones."
 sidebar:
   order: 1
 ---
 
-Una **orden** es cada compra que hace una persona. Agrupa una o más entradas y guarda el estado del pago, los datos del comprador y las respuestas del checkout.
+Un **pedido** es cada compra que hace una persona. Agrupa una o más entradas y guarda el estado del pago, los datos del comprador y las respuestas del checkout.
 
-![Listado de pedidos/órdenes](/img/panel/ev-orders.png)
+![Listado de pedidos](/img/panel/ev-orders.png)
 
-## Ver las órdenes
+## Ver los pedidos
 
-En el evento, andá a **Pedidos** (menú **Venta de boletos**). Ves la lista con: comprador, total, estado, medio de pago y fecha. Podés **buscar** por nombre/email y **filtrar** por estado.
+En el evento, andá a **Pedidos** (menú **Venta de entradas**). Ves la lista con el cliente, el detalle del pedido, el monto, el pago y el estado. Podés buscar por nombre o email y filtrar por estado.
 
 ## Estados
 
-| Estado de la orden | Significado |
+| Estado | Significado |
 |---|---|
-| **Completada** | Pago confirmado, entradas emitidas. |
-| **Esperando pago** | Falta confirmar el pago (offline o MP pendiente). |
-| **Cancelada** | Anulada; el stock se libera. |
-
-| Estado de pago | Significado |
-|---|---|
-| **Pagado** | Entró el dinero. |
-| **Pendiente** | Aún no confirmado. |
+| **Completado** | Pago confirmado, entradas emitidas. |
+| **Reservado** | El comprador está pagando: las entradas se le guardan durante el tiempo de espera del pedido. |
+| **Esperando pago** | MercadoPago todavía no confirmó el pago (por ejemplo, un cupón de efectivo). |
+| **Esperando pago offline** | Falta que confirmes un [pago offline](/pagos/offline/). |
+| **Pago fallido** | El pago no se pudo completar. |
 | **Reembolsado** | Se devolvió el total desde MercadoPago (Passix lo registra solo). |
+| **Cancelado** | Anulado; el stock se libera. |
+| **Abandonado** | La reserva venció sin que se pagara. |
 
 Las ventas de la [taquilla](/check-in/taquilla/) muestran además el **Operador** que vendió y el **Pago** con que se cobró.
 
-## Acciones sobre una orden
+## Acciones sobre un pedido
 
-Abriendo una orden podés:
+Abriendo un pedido podés:
 
-- **Reenviar** el email con las entradas.
-- **Marcar como pagada** (para [pago offline](/pagos/offline/)).
-- **Cancelar** la orden y liberar el stock.
+- **Reenviar correo electrónico del pedido**, con las entradas.
+- **Marcar como pagado** (para [pago offline](/pagos/offline/)).
+- **Cancelar pedido** y liberar el stock.
 - Los **reembolsos** se hacen desde MercadoPago, no desde acá → ver [Reembolsos](/ventas/reembolsos/).
 - Ver las **respuestas** a las [preguntas del checkout](/evento/preguntas/).
 - Editar datos del comprador o de los asistentes.
 
 ## Exportar
 
-Podés **exportar** las órdenes a CSV desde [Reportes](/ventas/reportes/) para tu contabilidad.
+Con **Exportar**, arriba de la lista, bajás los pedidos en CSV para tu contabilidad. Los totales por día y por entrada están en [Reportes](/ventas/reportes/).
 
 :::tip
-Si un comprador dice que "no le llegó la entrada", lo más rápido es abrir su orden y usar **Reenviar email** (pedile que revise spam).
+Si un comprador dice que "no le llegó la entrada", lo más rápido es abrir su pedido y usar **Reenviar correo electrónico del pedido** (pedile que revise spam).
 :::

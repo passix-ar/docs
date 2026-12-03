@@ -37,7 +37,7 @@ Si es un teatro, un auditorio o una cena con mesas, podés armar el **plano de l
 
 ## 5. Publicá y compartí
 
-Cuando esté listo, cambiá el estado de **Borrador** a **Publicado** y compartí el link. ¡Ya podés vender!
+Cuando esté listo, cambiá el estado de **Borrador** a **En vivo** y compartí el link. ¡Ya podés vender!
 
 Si el evento todavía no tiene un método de pago con el que cobrar, al publicar Passix te avisa y te ofrece el botón **Conectar MercadoPago** o el link para habilitar el pago offline. Cuando lo resolvés, volvés al evento y publicás. Si el aviso es por la cuenta sin verificar, buscá el email de verificación que te mandamos al registrarte.
 
@@ -56,5 +56,5 @@ Creá una **lista de check-in** y escaneá los QR en la puerta desde el celular.
 - [ ] Fecha, hora y ubicación correctas
 - [ ] Flyer cuadrado y descripción cargados
 - [ ] Si vendés butacas, el plano de la sala armado
-- [ ] Evento en estado **Publicado**
+- [ ] Evento en estado **En vivo**
 :::

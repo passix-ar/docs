@@ -9,23 +9,35 @@ La **organización** es la entidad bajo la que vendés. Desde su panel ves todos
 
 ## Qué encontrás
 
-- **Todos tus eventos** (activos, borradores y pasados).
-- **Métricas consolidadas**: ventas e ingresos sumando todos los eventos.
-- Accesos a la configuración global: marca, pagos, equipo.
+- **Eventos**: todos tus eventos (próximos, terminados y archivados).
+- **Panel del organizador** e **Informes**: ventas e ingresos de todos tus eventos juntos.
+- **Diseñador de página de inicio**: tu [página pública](/organizacion/pagina/).
+- **Webhooks**: integraciones → [Webhooks](/tecnico/webhooks/).
 
-## Configuración de la organización
+## Configuración del organizador
+
+Desde **Ajustes**, en el menú del organizador:
 
 | Sección | Para qué |
 |---|---|
-| **Datos / Marca** | Nombre, logo y estilo → [Página de la organización](/organizacion/pagina/) |
-| **Pagos** | Conexión con MercadoPago → [Pagos](/organizacion/pagos/) |
-| **Equipo** | Invitar personas y roles → [Equipo](/organizacion/equipo/) |
-| **Impuestos y cargos** | Fees globales → [Impuestos](/pagos/impuestos-cargos/) |
-| **Plantillas de email** | Los emails automáticos → [Emails](/organizacion/emails/) |
+| **Información básica** | Nombre del organizador, email, teléfono, sitio web, divisa y zona horaria por defecto |
+| **Dirección** | La dirección de tu organización |
+| Logo y portada | Las imágenes de tu [página pública](/organizacion/pagina/) |
+| **Enlaces sociales** | Tus redes, que se muestran en tu página pública |
+| **SEO** | Cómo se ve tu página en buscadores y al compartirla |
 | **Seguimiento y analítica** | Píxeles de medición → [Tracking](/organizacion/tracking/) |
-| **Webhooks** | Integraciones → [Webhooks](/tecnico/webhooks/) |
+| **Plantillas de correo** | Los emails automáticos → [Emails](/organizacion/emails/) |
+| **Valores predeterminados de eventos** | Con qué arrancan los eventos nuevos (abajo) |
 
-También podés cargar tus **redes sociales y sitio web**, que se muestran en tu [página pública](/organizacion/pagina/).
+## Configuración de la cuenta
+
+Lo que vale para toda la cuenta está en **Configuración de la cuenta**:
+
+| Sección | Para qué |
+|---|---|
+| **Pago y plan** | Conexión con MercadoPago → [Pagos](/organizacion/pagos/) |
+| **Usuarios** | Invitar personas y darles un rol → [Equipo](/organizacion/equipo/) |
+| **Impuestos y tarifas** | Impuestos y cargos globales → [Impuestos](/pagos/impuestos-cargos/) |
 
 ## Valores predeterminados de eventos
 

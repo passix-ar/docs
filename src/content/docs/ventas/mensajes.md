@@ -17,12 +17,12 @@ Esto es para los emails que escribís **vos**. Los que Passix manda solo en cada
 
 - **Todos** los asistentes del evento.
 - Compradores de un **tipo de entrada** específico.
-- Un **asistente** u **orden** puntual.
+- Un **asistente** o un **pedido** puntual.
 
 ## Enviar un mensaje
 
 1. En el evento, andá a **Mensajes**.
-2. **Nuevo mensaje**.
+2. Tocá **Redactar**.
 3. Elegí los **destinatarios**.
 4. Escribí **asunto** y **contenido**.
 5. Enviá **ahora** o **programá** una fecha/hora.

@@ -84,11 +84,11 @@ La tarjeta de cada sección lleva el conteo en vivo — **disponibles / reservad
 |---|---|
 | **Disponible** | Se puede elegir y comprar. |
 | **Reservado** | Alguien la tiene tomada mientras completa el pago. Se libera sola si no paga. |
-| **Vendido** | Ya tiene dueño: orden pagada, o esperando el pago offline. |
+| **Vendido** | Ya tiene dueño: pedido pagado, o esperando el pago offline. |
 
 Los asientos **bloqueados** no aparecen en esta cuenta: no son un estado, directamente no existen en el plano (se dibujan como huecos).
 
-El tiempo que una butaca queda **reservada** es el **Tiempo de reserva** del evento (15 minutos por defecto). Se configura en [Configuración del evento](/evento/configuracion/).
+El tiempo que una butaca queda **reservada** es el **Tiempo de espera del pedido** del evento (15 minutos por defecto). Se configura en [Configuración del evento](/evento/configuracion/).
 
 ## El stock de la entrada sigue mandando
 
@@ -104,7 +104,7 @@ Lo mismo vale para la [capacidad y aforo](/evento/capacidad/): si la entrada par
 
 ## Qué ve el comprador
 
-En la página del evento, apenas elige la cantidad de una entrada con sección activa, se le abre **Elige tus asientos** con el plano:
+En la página del evento, apenas elige la cantidad de una entrada con sección activa, se le abre **Elegí tus asientos** con el plano:
 
 1. Ve el escenario y las secciones tal como las acomodaste.
 2. Toca las butacas libres hasta completar la cantidad que eligió (*"2 de 3 butacas seleccionadas"*).
@@ -121,7 +121,7 @@ El plano que armás acá es un esquema. Si querés que el comprador vea cómo es
 
 Una vez comprada, la butaca acompaña al asistente en todos lados:
 
-- En su **ticket con QR** y en el email de confirmación (*"Tu butaca: Sector VIP - A5"*).
+- En su **entrada con QR** y en el email de confirmación (*"Tu butaca: Sector VIP - A5"*).
 - En la columna **Asiento** de [Asistentes](/ventas/asistentes/) y en el **CSV** exportado.
 - En la pantalla de **check-in**, junto al nombre, para poder ubicar a la persona en la puerta.
 - Como variable **`{{ attendee.seat }}`** si usás plantillas de email.
@@ -139,7 +139,7 @@ Podés editar una sección en cualquier momento, pero Passix protege lo ya vendi
 
 ### Sacar una sección de la venta
 
-Si querés frenar la venta de un sector sin borrar nada, **Desactivá** la sección: desaparece del plano del comprador y esa entrada vuelve a venderse sin elección de butaca. Las butacas ya vendidas siguen siendo válidas.
+Si querés frenar la venta de un sector sin borrar nada, tocá **Desactivar** en la sección: desaparece del plano del comprador y esa entrada vuelve a venderse sin elección de butaca. Las butacas ya vendidas siguen siendo válidas.
 
 ## Invitados y ventas por fuera
 
@@ -147,9 +147,9 @@ Si alguien te pagó en efectivo o por transferencia, o es un invitado, cargalo e
 
 ## Cancelaciones y reembolsos
 
-- Si **cancelás una orden**, sus butacas vuelven al plano como disponibles.
+- Si **cancelás un pedido**, sus butacas vuelven al plano como disponibles.
 - Si **cancelás un asistente** puntual, se libera su butaca.
-- Un reembolso hecho desde MercadoPago **no libera la butaca por sí solo**: cancelá la orden en Passix. Ver [Reembolsos](/ventas/reembolsos/).
+- Un reembolso hecho desde MercadoPago **no libera la butaca por sí solo**: cancelá el pedido en Passix. Ver [Reembolsos](/ventas/reembolsos/).
 
 En los dos casos la butaca queda lista para venderse de nuevo, sin que tengas que tocar el plano.
 
@@ -162,6 +162,6 @@ Es rápido si anotás la receta de cada sector (nombre, entrada vinculada, filas
 ## Buenas prácticas
 
 - Armá el plano **antes de publicar** el evento: mover secciones con ventas hechas es incómodo y cambia lo que ya vio el comprador.
-- Un **nombre por sector real** (*Platea baja*, *Pullman*, *Palco 3*), no nombres genéricos: es lo que el asistente va a leer en su ticket y buscar en la sala.
+- Un **nombre por sector real** (*Platea baja*, *Pullman*, *Palco 3*), no nombres genéricos: es lo que el asistente va a leer en su entrada y buscar en la sala.
 - Probá el plano desde el **celular** con la [vista previa del evento](/evento/pagina/): la mayoría de tus compradores elige butaca en pantalla chica.
 - Si tu sala tiene sectores con precios distintos, **una entrada y una sección por sector**. No intentes resolverlo con una sola sección.
