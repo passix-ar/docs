@@ -26,7 +26,7 @@ En el evento, andá a **Pedidos** (menú **Venta de entradas**). Ves la lista co
 | **Cancelado** | Anulado; el stock se libera. |
 | **Abandonado** | La reserva venció sin que se pagara. |
 
-Las ventas de la [taquilla](/check-in/taquilla/) muestran además el **Operador** que vendió y el **Pago** con que se cobró.
+Las [ventas en puerta](/check-in/taquilla/) muestran además el **Operador** que vendió y el **Pago** con que se cobró.
 
 ## Acciones sobre un pedido
 
