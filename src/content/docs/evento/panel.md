@@ -45,7 +45,7 @@ El menú lateral está agrupado igual que en el panel. Entre paréntesis, el nom
 |---|---|
 | **Entradas y productos** | Crear y editar lo que vendés → [ver](/evento/entradas/) |
 | **Pedidos** | Ver y gestionar compras → [ver](/ventas/ordenes/) |
-| **Taquilla** | Vender en la puerta → [ver](/check-in/taquilla/) |
+| **Venta en puerta** | Vender en la puerta → [ver](/check-in/taquilla/) |
 | **Códigos promocionales** | Descuentos y accesos → [ver](/evento/codigos-promocionales/) |
 | **Afiliados** | Medir ventas por promotor → [ver](/organizacion/afiliados/) |
 
