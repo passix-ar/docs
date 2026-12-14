@@ -19,7 +19,8 @@ La venta en puerta se habilita **por cuenta**. Si en **Venta en puerta** te apar
    - Con **Vender lo que se vende online** prendido, la caja vende lo mismo que tu página, dentro de sus fechas de venta.
    - Apagalo para elegir los productos. Así podés vender en la puerta entradas **ocultas** o que ya cerraron su venta online.
 4. Si querés que el personal pueda emitir entradas sin cargo, prendé **Permitir cortesías**.
-5. Tocá **Crear caja**. Passix te muestra el **link** y el **PIN**.
+5. En **Al cobrar** dejá **Escanean el QR**, o elegí [paga y pasa](#paga-y-pasa) si el comprador entra apenas paga.
+6. Tocá **Crear caja**. Passix te muestra el **link** y el **PIN**.
 
 ![La venta en puerta en el panel del evento](/img/panel/ev-box-office.png)
 
@@ -31,7 +32,7 @@ Creá una caja por cada punto de venta: cada una tiene su link, su PIN y su arqu
 
 | Acción | Para qué |
 |---|---|
-| **Editar** | Cambiar el nombre, los productos o las cortesías. |
+| **Editar** | Cambiar el nombre, los productos, las cortesías o qué pasa **Al cobrar**. |
 | **Arqueo** | Ver lo vendido por operador y medio de pago. |
 | **Copiar enlace** / **Abrir caja** | Pasarle el link al personal o abrirla vos. |
 | **Resetear PIN** | Generar un PIN nuevo. Se cierra la sesión de todos los que vendían con el anterior. |
@@ -62,12 +63,38 @@ Creá una caja por cada punto de venta: cada una tiene su link, su PIN y su arqu
 Mientras cobrás, las entradas y las butacas quedan **reservadas por 30 minutos**. Si el comprador se arrepiente, tocá **Volver a la venta** y se liberan.
 :::
 
+## Paga y pasa
+
+En muchas puertas el comprador paga y entra, sin que nadie le escanee el QR. Con **paga y pasa**, la caja marca el ingreso de las entradas apenas se completa la venta: el contador de ingresos queda al día, y esas entradas ya no sirven para que entre otra persona.
+
+1. En **Venta en puerta**, abrí el menú **⋮** de la caja y tocá **Editar**.
+2. En **Al cobrar**, elegí **Paga y pasa** con la [lista de check-in](/check-in/listas/) donde se marcan los ingresos.
+3. Si querés lo mismo en todas las cajas del evento, tildá **Aplicar a todas las cajas del evento**. También sirve para volver todas a **Escanean el QR** de una vez.
+
+En la lista de cajas, cada una dice **Paga y pasa** o **Escanean el QR**.
+
+Al completar una venta, la caja muestra cómo quedó el ingreso:
+
+| Mensaje | Qué hacer |
+|---|---|
+| ***Ingreso marcado: pueden pasar*** | Nada: el comprador entra. |
+| ***Se marcó el ingreso de 1 de 2 entradas: las demás tienen que escanear su QR*** | Alguna entrada no está en la lista elegida. Esas se escanean en la puerta. |
+| ***No se marcó el ingreso: que escaneen el QR*** | Por ejemplo, se cortó la señal o la lista está cerrada. La venta queda cobrada igual: tocá **Reintentar** o escaneá el QR. |
+
+Tené en cuenta:
+
+- Una caja con paga y pasa **no anula ventas**, porque el comprador ya entró. Si hubo un error, la venta la cancela alguien de tu equipo desde [Pedidos](/ventas/ordenes/).
+- La caja toma el cambio **cuando el personal entra con el PIN**. Si lo cambiás con la caja abierta, que salgan y vuelvan a entrar.
+- Una venta de varias entradas marca todas. Si parte del grupo llega más tarde, su QR va a decir que ya ingresó.
+- Si la gente puede salir y volver a entrar, usá sello o pulsera: su entrada ya figura como usada.
+
 ## Ventas: reenviar y anular
 
 En la pestaña **Ventas** de la caja están las últimas 20 ventas. Tocá una para:
 
 - **Mandar las entradas por mail.** Si la venta no tenía email, cargalo en **Enviar las entradas por email**. Si ya tenía, tocá **Reenviar entradas**. Cada venta se puede enviar hasta 3 veces cada 10 minutos.
 - **Anular venta**, para corregir un error en el momento. **Anular venta** cancela las entradas y libera el stock y las butacas. Se puede solo:
+  - si la caja **no es** [paga y pasa](#paga-y-pasa);
   - durante los **30 minutos** siguientes a la venta;
   - si **ninguna entrada se escaneó** todavía en la puerta;
   - si **no se cobró con Mercado Pago**. Esa venta se devuelve desde Mercado Pago (ver [Reembolsos](/ventas/reembolsos/)) y se cancela desde [Pedidos](/ventas/ordenes/).
