@@ -78,7 +78,7 @@ Al completar una venta, la caja muestra cómo quedó el ingreso:
 | Mensaje | Qué hacer |
 |---|---|
 | ***Ingreso marcado: pueden pasar*** | Nada: el comprador entra. |
-| ***Se marcó el ingreso de 1 de 2 entradas*** | Alguna entrada no está en la lista elegida. Esas se escanean en la puerta. |
+| ***Se marcó el ingreso de 1 de 2 entradas: las demás tienen que escanear su QR*** | Alguna entrada no está en la lista elegida. Esas se escanean en la puerta. |
 | ***No se marcó el ingreso: que escaneen el QR*** | Por ejemplo, se cortó la señal o la lista está cerrada. La venta queda cobrada igual: tocá **Reintentar** o escaneá el QR. |
 
 Tené en cuenta:
