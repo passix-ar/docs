@@ -7,6 +7,8 @@ sidebar:
 
 El reembolso se hace **desde MercadoPago**, y la cancelación de las entradas, **desde Passix**. Son dos pasos distintos, y conviene hacer los dos.
 
+Si el pedido se pagó **por transferencia**, la plata la devolvés desde tu banco a la cuenta de la que vino → ver [Cobrar por transferencia](/pagos/transferencia/#devolver-una-compra).
+
 ## Devolver el dinero
 
 Passix no inicia reembolsos: la plata está en **tu** cuenta de MercadoPago, así que la devolvés desde ahí.

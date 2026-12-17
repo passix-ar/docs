@@ -13,7 +13,7 @@ Los reembolsos los gestiona el **organizador** del evento, no Passix directament
 
 1. Buscá el **contacto del organizador** (en la página del evento o en el email de tu compra).
 2. Escribile indicando tu **email de compra** y el **número de pedido**.
-3. El organizador te devuelve el dinero desde su cuenta de MercadoPago. Cuando se acredita, te llega un email de Passix con el monto.
+3. El organizador te devuelve el dinero desde su cuenta de MercadoPago o, si pagaste [por transferencia](/compradores/pagar-por-transferencia/), con una transferencia a la cuenta de la que pagaste. Cuando se acredita, te llega un email de Passix con el monto.
 
 ## Cómo te llega la devolución
 

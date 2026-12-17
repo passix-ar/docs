@@ -27,8 +27,8 @@ El estado del evento no se cambia acá: arriba de todo, en el panel del evento, 
 
 ## Pago y facturación
 
-- **Métodos de pago** habilitados: **Aceptá pagos a través de MercadoPago** y/o **Pagos offline**.
-- Ver [Cómo cobra Passix](/pagos/como-cobra-passix/) y [MercadoPago](/pagos/mercadopago/).
+- **Métodos de pago** habilitados: **Aceptá pagos a través de MercadoPago**, **Transferencia (Talo)** (solo en eventos en pesos) y/o **Pagos offline**.
+- Ver [Cómo cobra Passix](/pagos/como-cobra-passix/), [MercadoPago](/pagos/mercadopago/) y [Cobrar por transferencia](/pagos/transferencia/).
 
 Un evento **publicado** tiene que quedarse siempre con al menos un método con el que cobrar. Si intentás destildarlos todos, no te va a dejar guardar: pasalo a **Borrador** primero.
 
