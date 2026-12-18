@@ -21,11 +21,13 @@ La cuenta receptora es la cuenta bancaria donde recibís tu parte. Se carga una 
 Solo el **dueño de la cuenta** (quien la creó) puede cargar o cambiar la cuenta receptora. El CBU tiene que estar a nombre de ese CUIT.
 :::
 
-Antes del primer retiro, la cuenta receptora tiene que quedar **aprobada en Talo**. Mientras tanto podés vender igual: tus ventas quedan guardadas y se envían a tu banco apenas se aprueba. Mientras falta la aprobación, en **Pago y plan** ves el aviso **Talo todavía tiene que aprobar esta cuenta**.
+Después la revisamos nosotros. Suele tardar menos de una hora, de 9 a 21. Mientras tanto ves el aviso **Estamos revisando esta cuenta** en **Pago y plan**, y la transferencia todavía no se puede prender en tus eventos: podés seguir vendiendo con MercadoPago. Apenas la aprobamos te llega un email, y desde ahí la activás en cada evento.
+
+Si no la podemos aprobar, ves el aviso **No pudimos aprobar esta cuenta** y te llega un email. Escribinos a soporte para saber por qué, o cargá otra cuenta.
 
 ### Cambiar el CBU
 
-Tocá **Cambiar CBU** y cargá el nuevo. Se usa **desde la próxima venta**; lo que ya estaba en camino sale al CBU anterior. Te llega un email cada vez que se carga o se cambia la cuenta.
+Tocá **Cambiar CBU** y cargá el nuevo. También lo revisamos antes de usarlo: mientras tanto tus ventas siguen yendo al CBU anterior, sin cortar la venta. Desde que se aprueba, las ventas nuevas van al CBU nuevo; lo que ya estaba en camino sale al anterior. Te llega un email cada vez que cargás una cuenta y cuando la aprobamos.
 
 El **CUIT no se puede cambiar**. Si lo necesitás, escribinos a soporte.
 
