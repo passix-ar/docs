@@ -1,6 +1,6 @@
 ---
 title: Acceder a tus entradas
-description: Dónde encontrar tu entrada con QR después de comprar.
+description: "Dónde encontrar tu entrada con QR después de comprar: email, WhatsApp o el link de tu pedido."
 sidebar:
   order: 2
 ---
@@ -10,6 +10,7 @@ Después de pagar, tu entrada con **código QR** queda disponible al instante.
 ## Dónde encontrarla
 
 - En el **email de confirmación** que te llega tras la compra.
+- En **WhatsApp**, si dejaste tu número al comprar: tocá **Ver mis entradas** en el mensaje. Ver [Recibir las entradas por WhatsApp](/compradores/comprar/#recibir-las-entradas-por-whatsapp).
 - Desde el **link de tu pedido**, que podés volver a abrir cuando quieras.
 
 ## ¿Perdiste el email?
