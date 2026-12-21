@@ -44,5 +44,5 @@ Abriendo un pedido podés:
 Con **Exportar**, arriba de la lista, bajás los pedidos en CSV para tu contabilidad. Los totales por día y por entrada están en [Reportes](/ventas/reportes/).
 
 :::tip
-Si un comprador dice que "no le llegó la entrada", lo más rápido es abrir su pedido y usar **Reenviar correo electrónico del pedido** (pedile que revise spam).
+Si un comprador dice que "no le llegó la entrada", lo más rápido es abrir su pedido y usar **Reenviar correo electrónico del pedido** (pedile que revise spam). Si dejó su WhatsApp al comprar, el link también le llegó por ahí. **Reenviar correo electrónico del pedido** manda solo el email.
 :::
