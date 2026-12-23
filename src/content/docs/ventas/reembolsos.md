@@ -18,14 +18,14 @@ Cuando MercadoPago confirma un reembolso, sea **total** o **parcial**, Passix lo
 
 | Devolviste | El pedido queda como |
 |---|---|
-| Una parte | **Reembolsado parcialmente**, con el monto devuelto hasta ahora |
-| Otra parte más | Se suma al monto devuelto |
+| Una parte | **Reembolsado parcialmente**, con lo devuelto hasta ahora en **Total reembolsado** |
+| Otra parte más | Se suma a **Total reembolsado** |
 | Todo | **Reembolsado** |
 
 Con cada reembolso, el comprador recibe un email con el monto de esa devolución.
 
 :::note[Cobros dobles y contracargos]
-Si MercadoPago le cobró dos veces el mismo pedido y le devolvés el cobro de más, el pedido **no cambia**: sigue pagado y con sus entradas. Si el comprador desconoce el pago ante su banco (un **contracargo**), el pedido figura como reembolsado, sin mandarle email.
+Si MercadoPago le cobró dos veces el mismo pedido y le devolvés el cobro de más, el pedido **no cambia**: sigue pagado y con sus entradas. Si el comprador desconoce el pago ante su banco (un **contracargo**) y no le habías devuelto nada, el pedido figura como **Reembolsado**, sin mandarle email.
 :::
 
 Si devolvés una parte, cancelá en Passix las entradas que correspondan: el reembolso no las cancela.
