@@ -14,11 +14,21 @@ Passix no inicia reembolsos: la plata está en **tu** cuenta de MercadoPago, as�
 1. En MercadoPago, buscá el pago del comprador en tu actividad.
 2. Elegí **devolver el dinero** y confirmá.
 
-Cuando MercadoPago confirma un **reembolso total**, Passix lo registra solo: el pedido queda como **Reembolsado** y el comprador recibe un email con el monto devuelto.
+Cuando MercadoPago confirma un reembolso, sea **total** o **parcial**, Passix lo registra solo:
 
-:::caution[Reembolsos parciales]
-Un reembolso **parcial** hecho en MercadoPago **no se refleja en Passix**: el pedido sigue figurando como pagado. Si devolvés una parte, anotalo vos y cancelá en Passix las entradas que correspondan.
+| Devolviste | El pedido queda como |
+|---|---|
+| Una parte | **Reembolsado parcialmente**, con el monto devuelto hasta ahora |
+| Otra parte más | Se suma al monto devuelto |
+| Todo | **Reembolsado** |
+
+Con cada reembolso, el comprador recibe un email con el monto de esa devolución.
+
+:::note[Cobros dobles y contracargos]
+Si MercadoPago le cobró dos veces el mismo pedido y le devolvés el cobro de más, el pedido **no cambia**: sigue pagado y con sus entradas. Si el comprador desconoce el pago ante su banco (un **contracargo**), el pedido figura como reembolsado, sin mandarle email.
 :::
+
+Si devolvés una parte, cancelá en Passix las entradas que correspondan: el reembolso no las cancela.
 
 ## Cancelar las entradas
 
