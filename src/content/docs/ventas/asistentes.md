@@ -29,9 +29,16 @@ Podés **agregar un asistente** manualmente (ej. invitados, prensa, cortesías, 
 
 1. En **Asistentes**, tocá **Crear**.
 2. Elegí la **entrada** y completá sus datos.
-3. Si esa entrada tiene [asientos numerados](/evento/asientos/), aparece el plano: elegí una butaca **libre** o una **bloqueada** (las punteadas). Las vendidas y reservadas no se pueden elegir.
+3. Si querés que la entrada también le llegue por WhatsApp, completá **WhatsApp (opcional)** con su celular: si es de Argentina, con la característica (por ejemplo `341 512 3456`); si es de otro país, con `+` y el código del país. Abajo del campo ves cómo queda el número.
+4. Si esa entrada tiene [asientos numerados](/evento/asientos/), aparece el plano: elegí una butaca **libre** o una **bloqueada** (las punteadas). Las vendidas y reservadas no se pueden elegir.
 
 Al guardar, la butaca queda vendida a su nombre y sale en su entrada, en el email y en el escáner, igual que en una compra normal. Si alguien la tomó mientras elegías, Passix te avisa que ya no está disponible.
+
+Si cargaste su WhatsApp, le llega un mensaje con el link a su pedido, desde donde ve y descarga su entrada, en el **Idioma** que elegiste. Sale aunque apagues **Enviar la confirmación del pedido y el correo de la entrada**. El campo aparece cuando tu cuenta tiene el email confirmado.
+
+:::caution[Revisá el número antes de guardar]
+Si el número está mal, el mensaje le llega a otra persona y no se puede corregir ni volver a mandar por WhatsApp: **Reenviar correo de la entrada** manda solo el email.
+:::
 
 ## Exportar
 

@@ -42,7 +42,7 @@ Para pagar con tarjeta no hace falta tener cuenta de MercadoPago.
 
 El campo **WhatsApp (opcional)** del paso 4 sirve para tener tu entrada a mano en el celular. Es **opcional** y se usa **solo para ese pedido**: no te suscribe a nada.
 
-- **Cómo escribir el número:** si es de Argentina, como lo escribís siempre, con la característica (con o sin 0, 15 o +54). Si es de otro país, con `+` y el código del país. Debajo de **Confirmá tu WhatsApp** ves cómo quedó guardado (*Lo mandamos a …*).
+- **Cómo escribir el número:** si es de Argentina, como lo escribís siempre, con la característica (con o sin 0, 15 o +54). Si es de otro país, con `+` y el código del país. Debajo de **Confirmá tu WhatsApp** ves cómo quedó guardado (*Te las enviamos a …*).
 - **Qué te llega:** un mensaje de Passix con tu pedido y el evento, y el botón **Ver mis entradas**, que abre tus entradas con el QR. Llega en el idioma en que compraste.
 - **El email te llega igual:** WhatsApp es una forma más de tener tu entrada, no reemplaza al email.
 
