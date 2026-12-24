@@ -38,11 +38,32 @@ Abriendo un pedido podés:
 - Los **reembolsos** se hacen desde MercadoPago, no desde acá → ver [Reembolsos](/ventas/reembolsos/).
 - Ver las **respuestas** a las [preguntas del checkout](/evento/preguntas/).
 - Editar datos del comprador o de los asistentes.
+- Cargar o corregir su **WhatsApp** y volver a mandar el mensaje → ver [Mandar las entradas por WhatsApp](#mandar-las-entradas-por-whatsapp).
+
+## Mandar las entradas por WhatsApp
+
+En un pedido **Completado**, la sección **WhatsApp** muestra el número del pedido y cómo salió el último mensaje con el link a las entradas. Desde ahí podés cargar un número si el pedido no tenía, corregir uno mal escrito y volver a mandar el mensaje.
+
+1. Abrí el pedido y desplegá **WhatsApp**.
+2. Completá **WhatsApp** con el celular: si es de Argentina, con la característica (por ejemplo `341 512 3456`); si es de otro país, con `+` y el código del país. Abajo del campo ves cómo queda el número.
+3. Tocá **Enviar por WhatsApp**. El mensaje sale al número que cargaste.
+
+Para cargar o corregir el número, tu cuenta tiene que tener el email confirmado. El estado del mensaje se actualiza solo:
+
+| Estado | Significado |
+|---|---|
+| **Todavía no se envió** | El número está cargado y el mensaje está por salir. |
+| **Enviando** | El mensaje está saliendo. Hasta que termine, no se puede volver a mandar. |
+| **Enviado** | WhatsApp recibió el mensaje para entregarlo. |
+| **Entregado** | El mensaje llegó al celular. |
+| **Leído** | La persona abrió el mensaje. |
+| **Fallido** | No se pudo mandar. Abajo dice por qué: el número no tiene WhatsApp, o el número o tu cuenta llegaron al límite de mensajes del día. |
+| **Sin confirmar** | No se sabe si el mensaje salió, así que no se puede volver a mandar por WhatsApp. Usá **Reenviar correo electrónico del pedido**. |
 
 ## Exportar
 
 Con **Exportar**, arriba de la lista, bajás los pedidos en CSV para tu contabilidad. Los totales por día y por entrada están en [Reportes](/ventas/reportes/).
 
 :::tip
-Si un comprador dice que "no le llegó la entrada", lo más rápido es abrir su pedido y usar **Reenviar correo electrónico del pedido** (pedile que revise spam). Si dejó su WhatsApp al comprar, el link también le llegó por ahí. **Reenviar correo electrónico del pedido** manda solo el email.
+Si un comprador dice que "no le llegó la entrada", lo más rápido es abrir su pedido y usar **Reenviar correo electrónico del pedido** (pedile que revise spam). Si dejó su WhatsApp al comprar, el link también le llegó por ahí. **Reenviar correo electrónico del pedido** manda solo el email: para volver a mandarlo por WhatsApp, usá **Enviar por WhatsApp**.
 :::
