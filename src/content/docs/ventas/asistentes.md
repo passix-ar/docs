@@ -36,6 +36,8 @@ Al guardar, la butaca queda vendida a su nombre y sale en su entrada, en el emai
 
 Si cargaste su WhatsApp, le llega un mensaje con el link a su pedido, desde donde ve y descarga su entrada, en el **Idioma** que elegiste. Sale aunque apagues **Enviar la confirmación del pedido y el correo de la entrada**. El campo aparece cuando tu cuenta tiene el email confirmado.
 
+Con el WhatsApp cargado, el email pasa a ser opcional: alcanza con uno de los dos, pero sin ninguno no se puede crear. Sin email no le llega ningún correo (ni la entrada, ni los mensajes que le mandes, ni los avisos de cambios del evento): solo le llega el WhatsApp con el link a su pedido. Si el campo de WhatsApp no aparece, el email sigue siendo obligatorio. Después lo podés **Editar** como a cualquier asistente, aunque no tenga email.
+
 :::caution[Revisá el número antes de guardar]
 Si el número está mal, el mensaje le llega a otra persona. Para corregirlo, buscá su pedido en **Pedidos** y volvé a mandarlo desde la sección **WhatsApp**: ver [Mandar las entradas por WhatsApp](/ventas/ordenes/#mandar-las-entradas-por-whatsapp). **Reenviar correo de la entrada** manda solo el email.
 :::
