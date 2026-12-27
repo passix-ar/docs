@@ -37,7 +37,7 @@ Al guardar, la butaca queda vendida a su nombre y sale en su entrada, en el emai
 Si cargaste su WhatsApp, le llega un mensaje con el link a su pedido, desde donde ve y descarga su entrada, en el **Idioma** que elegiste. Sale aunque apagues **Enviar la confirmación del pedido y el correo de la entrada**. El campo aparece cuando tu cuenta tiene el email confirmado.
 
 :::caution[Revisá el número antes de guardar]
-Si el número está mal, el mensaje le llega a otra persona y no se puede corregir ni volver a mandar por WhatsApp: **Reenviar correo de la entrada** manda solo el email.
+Si el número está mal, el mensaje le llega a otra persona. Para corregirlo, buscá su pedido en **Pedidos** y volvé a mandarlo desde la sección **WhatsApp**: ver [Mandar las entradas por WhatsApp](/ventas/ordenes/#mandar-las-entradas-por-whatsapp). **Reenviar correo de la entrada** manda solo el email.
 :::
 
 ## Exportar
