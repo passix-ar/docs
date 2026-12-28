@@ -17,6 +17,8 @@ Passix cobra a través de **MercadoPago**. Conectás tu cuenta una vez y el dine
 4. Autorizá a Passix a operar en tu nombre.
 5. Volvés al panel con la cuenta ya **vinculada**. ✅
 
+La conexión la termina la misma persona que la empezó, con su sesión de Passix abierta en ese navegador. Si MercadoPago te devuelve a un navegador donde no iniciaste sesión (por ejemplo, porque se abrió la app de MercadoPago), la conexión no se guarda: volvé a **Pago y plan** y empezala de nuevo desde ahí.
+
 Esto usa la conexión oficial de MercadoPago (OAuth): Passix nunca ve tu contraseña de MP.
 
 La autorización se **renueva sola**: no tenés que volver a conectar la cuenta cada tantos meses.
@@ -67,5 +69,7 @@ Todos los estados están en [Pedidos](/ventas/ordenes/).
 - **"Pagué pero el pedido sigue pendiente"**: puede ser demora del webhook de MP. Suele resolverse en minutos; si no, revisá el pedido en [Pedidos](/ventas/ordenes/).
 
 :::caution
-Cambiar la cuenta de MercadoPago conectada afecta solo a las **ventas futuras**. Las ventas ya cobradas quedaron en la cuenta anterior.
+Para **cambiar la cuenta** de MercadoPago conectada, primero [desconectá](/pagos/mercadopago/#desconectar-tu-cuenta) la actual y después conectá la nueva: Passix no deja reemplazar una cuenta conectada por otra de una vez. Reconectar **la misma** cuenta sí funciona siempre.
+
+El cambio afecta solo a las **ventas futuras**. Las ventas ya cobradas quedaron en la cuenta anterior.
 :::
